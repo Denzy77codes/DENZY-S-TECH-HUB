@@ -668,3 +668,6 @@ button{
     }
 
 }
+@media (max-width: 600px) {
+  .hero { display: none; }
+}
