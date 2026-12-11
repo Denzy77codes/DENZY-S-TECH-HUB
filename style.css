@@ -691,3 +691,38 @@ button{
     }
 
 }
+.hero h1{
+
+    font-size:70px;
+
+    font-weight:900;
+
+    line-height:1;
+
+    background:linear-gradient(90deg,#ffffff,#00d4ff);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+body{
+
+    background:
+
+    radial-gradient(circle at top left,#1d4ed8 0%,transparent 30%),
+
+    radial-gradient(circle at bottom right,#06b6d4 0%,transparent 30%),
+
+    #0f172a;
+
+}
+.tagline{
+
+    font-size:22px;
+
+    color:#94a3b8;
+
+    margin-bottom:30px;
+
+}
