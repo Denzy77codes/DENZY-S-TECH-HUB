@@ -666,3 +666,28 @@ button{
         opacity:0;
 
     }
+    @media (max-width:768px){
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+
+    .hero h1{
+
+        font-size:40px;
+
+    }
+
+
+    .hero-image img{
+
+        width:280px;
+
+    }
+
+}
